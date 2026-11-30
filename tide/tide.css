@@ -1,0 +1,29 @@
+/* Tide – Theme-Reihe: Vikunja-Reihe
+ * angelehnt an: Vikunja (Aufgabenverwaltung)   (Register: /srv/FreeSynergy/.scratch/woche-11-23/themes/REIHEN.md; Name VORSCHLAG, Klärung mit 8a)
+ * Herkunft der Zahlenwerte: https://github.com/go-vikunja/vikunja (frontend/src/styles: custom-properties/colors.scss, shadows.scss, common-imports.scss, theme/content.scss)   Lizenz der Quelle: AGPL-3.0 (per GitHub-API belegt)
+ * Beleg: woche-11-23/themes/quellen/OFFENE-PRODUKTE.md §1 (hell 15 von 16, dunkel 16 von 16 Farbfeldern)
+ * Status: ungeprueft – Haiku-Auszug, Rollenzuordnung eigene Setzung; nur Einzelwerte, keine Dateien, Schriften, Logos, Marken.
+ * Hinweis: Schrift Quicksand/Open Sans, Vikunja-Marken und -Logos sind nicht übernommen; nur Einzelwerte (Fakten) aus der AGPL-Quelle. Zum Vergleich gedacht, eigene ID, eigenes Gesamtbild; vor Release vom Nutzer angesehen.
+ * Art: TEIL-THEME (Overlay auf ein Basis-Theme): Palette, Control-/Zeilenhöhe, Radius, Fokusring; Block-Einträge je Component fehlen. Nutzerentscheid 25.11.: Vikunja bekommt ein Theme (Bewertung des Helfers: ohne unverwechselbares Aussehen außer Blau und Schrift – Grauskala entspricht der Tailwind-Skala, nicht Vikunja-spezifisch).
+ * Laden: <id>.css + <id>.light.css ODER <id>.dark.css.
+ */
+
+/* Tide: Maße, Radien (beide Schemata) */
+:root {
+    --radius-default: 4px;   /* nur content.scss belegt; card/overlay nicht belegt */
+    --fs-height-control: 34px;   /* $button-height */
+    --fs-height-row: 44px;   /* berechnet (1.8rem·1.125 + .6rem + 2px) */
+    --fs-focus-width: 2px;
+    --text-base: 16px;   /* Basis 1 rem; px-Umrechnung unsere Annahme */
+    /* Schrift: Quicksand (Überschriften) und Open Sans (Text) nur als Namen, nicht übernommen; spacing nicht belegt */
+}
+/* Gantt/Zeitleiste: abgeleitet aus der Palette, nicht aus dem Vorbild (Vikunja hat ein Gantt, Werte nicht gelesen) */
+:root {
+    --fs-timeline-today: var(--accent);
+    --fs-timeline-bar: var(--accent);
+    --fs-timeline-bar-progress: color-mix(in srgb, var(--accent) 60%, var(--surface));
+    --fs-timeline-arrow: var(--text-secondary);
+    --fs-timeline-grid: var(--border);
+    --fs-timeline-weekend: color-mix(in srgb, var(--text-primary) 4%, var(--surface));
+    --fs-timeline-label: var(--text-primary);
+}

@@ -1,0 +1,44 @@
+/* Gauge – Theme-Reihe: Maßsatz-Reihe (Nextcloud-Raster) mit eigener Palette
+ * angelehnt an: Nextcloud (nur der Maßsatz)   (Register: /srv/FreeSynergy/.scratch/woche-11-23/themes/REIHEN.md; Name VORSCHLAG; Nutzerentscheid 25.11.: Teil-Theme mit eigenen gewählten Farben)
+ * Herkunft der Maße: https://github.com/nextcloud/server (apps/theming/lib/Themes/DefaultTheme.php, DarkTheme.php; core/css/variables.scss)   Lizenz der Quelle: AGPL-3.0 (per GitHub-API belegt)
+ * Beleg: woche-11-23/themes/quellen/OFFENE-PRODUKTE.md §3 (Maße); Farben: eigene Palette, kein Beleg nötig
+ * Status: ungeprueft – Haiku-Auszug der Maße, Rollenzuordnung eigene Setzung.
+ * Hinweis: Nextcloud-Name, -Logo und -Primärfarbe (Standardblau) sind NICHT übernommen; nur Maße (Raster, Klickflächen, Radien, Kopfzeile, Schriftgrößen) als Einzelwerte aus der AGPL-Quelle. Farben: EIGENE neutrale Palette (= Palette unseres eigenen Stils `simple`, fs-components-styles/src/styles/simple.rs, eigener Entwurf ohne Fremdquelle); Akzent und alle Farben später änderbar.
+ * Art: TEIL-THEME (Overlay auf ein Basis-Theme): Maße/Radien/Schrift-Größen + eigene neutrale Farben; Block-Einträge je Component fehlen.
+ * Laden: <id>.css + <id>.light.css ODER <id>.dark.css.
+ */
+
+/* Gauge: Maße (4-px-Raster, Klickflächen 24/34/48, Radien 4/8/12/16, Kopfzeile 44) */
+:root {
+    --radius-sm: 4px;        /* klein */
+    --radius-default: 8px;   /* control (Element) */
+    --radius-lg: 12px;       /* card (Container) */
+    --radius-xl: 16px;       /* overlay (Container groß) */
+    --space-1: 4px;      /* Raster (--default-grid-baseline) */
+    --space-2: 8px;       /* Körperabstand = 2 × Raster (belegt) */
+    --space-3: 12px;      /* 3 × Raster: eigene Setzung (Quelle nennt nur 4 und 8) */
+    --space-4: 16px;      /* 4 × Raster: eigene Setzung */
+    --space-6: 24px;     /* 6 × Raster: eigene Setzung */
+    --fs-height-control-dense: 24px;   /* Klickfläche klein */
+    --fs-height-control: 34px;         /* normal (--default-clickable-area) */
+    --fs-height-control-large: 48px;   /* groß */
+    --fs-height-head: 44px;            /* Kopfzeile */
+    --fs-focus-width: 2px;             /* fokussiert 2 px; Eingabe 1 px */
+    --text-xs: 13px;           /* klein */
+    --text-base: 15px;              /* Basis */
+    --leading-normal: 1.5;
+    --font-normal: 400;
+    --font-medium: 500;
+    --font-semibold: 600;
+    /* Schrift: System-UI-Stapel (nur Name, keine Datei); Zeilenhöhe der Liste, Dichte, Schatten, Toast, Switch, Tabelle, Kalender, Gantt: nicht belegt */
+}
+/* Gantt/Zeitleiste: abgeleitet aus der Palette, nicht aus dem Vorbild */
+:root {
+    --fs-timeline-today: var(--accent);
+    --fs-timeline-bar: var(--accent);
+    --fs-timeline-bar-progress: color-mix(in srgb, var(--accent) 60%, var(--surface));
+    --fs-timeline-arrow: var(--text-secondary);
+    --fs-timeline-grid: var(--border);
+    --fs-timeline-weekend: color-mix(in srgb, var(--text-primary) 4%, var(--surface));
+    --fs-timeline-label: var(--text-primary);
+}

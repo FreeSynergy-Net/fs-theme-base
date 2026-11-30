@@ -1,0 +1,8 @@
+id = "bar"
+series = "Gantt-Reihe (Frappe Gantt)"
+based-on = "Frappe Gantt"
+source = "https://github.com/frappe/gantt"
+source-license = "MIT"
+kind = "Overlay (Teil-Theme)"
+base = "nicht festgelegt (Overlay auf ein Basis-Theme)"
+status = "ungeprüft"

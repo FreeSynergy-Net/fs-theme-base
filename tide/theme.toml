@@ -1,0 +1,8 @@
+id = "tide"
+series = "Vikunja-Reihe"
+based-on = "Vikunja"
+source = "https://github.com/go-vikunja/vikunja"
+source-license = "AGPL-3.0"
+kind = "Overlay (Teil-Theme)"
+base = "nicht festgelegt (Overlay auf ein Basis-Theme)"
+status = "prüfen"

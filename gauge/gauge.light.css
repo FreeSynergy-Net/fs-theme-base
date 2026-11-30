@@ -1,0 +1,27 @@
+/* Gauge – Theme-Reihe: Maßsatz-Reihe (Nextcloud-Raster) mit eigener Palette
+ * angelehnt an: Nextcloud (nur der Maßsatz)   (Register: /srv/FreeSynergy/.scratch/woche-11-23/themes/REIHEN.md; Name VORSCHLAG; Nutzerentscheid 25.11.: Teil-Theme mit eigenen gewählten Farben)
+ * Herkunft der Maße: https://github.com/nextcloud/server (apps/theming/lib/Themes/DefaultTheme.php, DarkTheme.php; core/css/variables.scss)   Lizenz der Quelle: AGPL-3.0 (per GitHub-API belegt)
+ * Beleg: woche-11-23/themes/quellen/OFFENE-PRODUKTE.md §3 (Maße); Farben: eigene Palette, kein Beleg nötig
+ * Status: ungeprueft – Haiku-Auszug der Maße, Rollenzuordnung eigene Setzung.
+ * Hinweis: Nextcloud-Name, -Logo und -Primärfarbe (Standardblau) sind NICHT übernommen; nur Maße (Raster, Klickflächen, Radien, Kopfzeile, Schriftgrößen) als Einzelwerte aus der AGPL-Quelle. Farben: EIGENE neutrale Palette (= Palette unseres eigenen Stils `simple`, fs-components-styles/src/styles/simple.rs, eigener Entwurf ohne Fremdquelle); Akzent und alle Farben später änderbar.
+ * Art: TEIL-THEME (Overlay auf ein Basis-Theme): Maße/Radien/Schrift-Größen + eigene neutrale Farben; Block-Einträge je Component fehlen.
+ * Laden: <id>.css + <id>.light.css ODER <id>.dark.css.
+ */
+
+/* Gauge – light (eigene neutrale Palette) */
+:root {
+    --background: #FFFFFF;
+    --surface: #F4F4F0;
+    --input-bg: #FFFFFF;
+    --text-primary: #111111;
+    --text-secondary: #4A4A4A;
+    --border: #6B6B6B;
+    --accent: #0B57D0;
+    --primary: #0B57D0;
+    --text-inverse: #FFFFFF;
+    --border-focus: #0B57D0;
+    --accent-subtle: #E8EEF9;
+    --selection: #D3E3FD;
+    --error: #B3261E;
+    --success: #146C2E;
+}

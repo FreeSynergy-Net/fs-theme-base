@@ -1,0 +1,25 @@
+/* Leaf (leaf) – Theme-Reihe: Android-Material-Reihe (F-Droid)
+ * angelehnt an: F-Droid   (Register: /srv/FreeSynergy/.scratch/woche-11-23/themes/REIHEN.md)
+ * Herkunft der Zahlenwerte: https://gitlab.com/fdroid/fdroidclient   Lizenz der Quelle: GPL-3.0
+ * Beleg: woche-11-23/installer/DOSSIER-D-fdroid-homebrew.md §1f
+ * Status: ungeprueft; vor Release vom Nutzer angesehen – Haiku-Auszug, Rollenzuordnung eigene Setzung; nur Einzelwerte (Fakten), keine Dateien, Schriften, Logos, Marken.
+ * Art: OVERLAY auf ein Basis-Theme: Palette/Maße/Radien; Block-Einträge je Component fehlen (siehe ABDECKUNG.md)
+ * Laden: <id>.css (gemeinsam) + <id>.light.css ODER <id>.dark.css je Schema (Blinc ThemeBundle/`set_css`, :root-Variablen).
+ * Namen: Blinc-Tokens (--background, --surface, …) wo Blinc eines hat; eigene Tokens `--fs-*` (Namen VORGESCHLAGEN, THEME-CONTRACT-Tokens jenseits des Blinc-Satzes).
+ */
+
+/* Leaf: Maße, Radien, Schrift (für beide Schemata) */
+:root {
+    --space-2: 8px;
+}
+
+/* Gantt/Zeitleiste (Component `timeline`): ABGELEITET aus der Palette dieses Themes, NICHT aus dem Vorbild belegt (eigene Setzung, ungeprüft) */
+:root {
+    --fs-timeline-today: var(--accent);
+    --fs-timeline-bar: var(--accent);
+    --fs-timeline-bar-progress: color-mix(in srgb, var(--accent) 60%, var(--surface));
+    --fs-timeline-arrow: var(--text-secondary);
+    --fs-timeline-grid: var(--border);
+    --fs-timeline-weekend: color-mix(in srgb, var(--text-primary) 4%, var(--surface));
+    --fs-timeline-label: var(--text-primary);
+}

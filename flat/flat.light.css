@@ -1,0 +1,28 @@
+/* Flat (flat) – Theme-Reihe: KDE-Reihe (Breeze/Kirigami)
+ * angelehnt an: KDE Breeze / Discover   (Register: /srv/FreeSynergy/.scratch/woche-11-23/themes/REIHEN.md)
+ * Herkunft der Zahlenwerte: https://github.com/KDE/breeze   Lizenz der Quelle: LGPL-2.0-or-later (Breeze); Discover gemischt LGPL/GPL
+ * Beleg: woche-11-23/installer/DOSSIER-B-kde-synaptic.md §2e
+ * Status: ungeprueft – Haiku-Auszug, Rollenzuordnung eigene Setzung; nur Einzelwerte (Fakten), keine Dateien, Schriften, Logos, Marken.
+ * Art: OVERLAY auf ein Basis-Theme: Palette/Maße/Radien; Block-Einträge je Component fehlen (siehe ABDECKUNG.md)
+ * Laden: <id>.css (gemeinsam) + <id>.light.css ODER <id>.dark.css je Schema (Blinc ThemeBundle/`set_css`, :root-Variablen).
+ * Namen: Blinc-Tokens (--background, --surface, …) wo Blinc eines hat; eigene Tokens `--fs-*` (Namen VORGESCHLAGEN, THEME-CONTRACT-Tokens jenseits des Blinc-Satzes).
+ */
+
+/* Flat – light: Farben */
+:root {
+    --background: #EFF0F1;   /* ground */
+    --surface: #DEE0E2;   /* panel */
+    --input-bg: #FFFFFF;   /* field */
+    --text-primary: #232629;   /* text */
+    --text-secondary: #707D8A;   /* text_weak */
+    --accent: #3DAEE9;   /* accent */
+    /* accent_text = on_accent im Dossier (Text AUF dem Akzent) – als --text-link ungeeignet, nicht gesetzt */
+    --text-inverse: #FFFFFF;   /* on_accent */
+    --border-focus: #3DAEE9;   /* focus */
+    --accent-subtle: #3DAEE9;   /* hover */
+    --selection: #3DAEE9;   /* selected */
+    --error: #DA4453;   /* error */
+    --success: #27AE60;   /* success */
+    --primary: #3DAEE9;   /* accent */
+}
+/* nicht belegt (fehlen absichtlich, Basis-Theme gilt): border */

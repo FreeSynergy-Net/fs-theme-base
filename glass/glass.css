@@ -1,0 +1,40 @@
+/* Glass (glass) – Theme-Reihe: eigene Reihe „Glass“ (kein Vorbildprodukt)
+ * angelehnt an: nichts Bestimmtes; Stilname laut ADR 0074:51 (Calm, Office, Craft, Glass, Playful, Contrast); Glas = Hintergrund-Unschärfe, Transluzenz, EIN Schatten (ADR 0074:56)
+ * Herkunft der Zahlenwerte: KEINE – eigener Entwurf, alle Werte von C5 gesetzt; Lizenz: unsere (MIT OR Apache-2.0)
+ * Status: ungeprueft – Kontrast NICHT gemessen (Glas hängt vom Hintergrund ab; WCAG-Prüfung auf Volltonersatz nötig); Entwurf, kein Vorbild-Abgleich.
+ * Art: OVERLAY auf ein Basis-Theme: Palette/Maße/Radien/Glas; Block-Einträge je Component fehlen (ABDECKUNG.md).
+ * Glas in Blinc: auch CSS kann es (`backdrop-filter: blur(..) saturate(..)` → GlassMaterial, blinc_css parser/properties/apply.rs:521-549 upstream gelesen); Rust-API GlassMaterial daneben. Die --fs-glass-*-Tokens sind Werte für `backdrop-filter`/den Leser (Opus-Entscheid ENTSCHEID-rust-style-oder-css.md Frage 3). Ob var() in backdrop-filter aufgelöst wird: nicht belegt.
+ * Blinc-Tokens wo vorhanden, eigene Tokens --fs-* (Namen VORGESCHLAGEN).
+ */
+
+:root {
+    /* Schrift: Familienname nur als Hinweis in theme.toml `font-hint` */
+    --radius-default: 10px;   /* control */
+    --radius-lg: 16px;        /* card */
+    --radius-xl: 22px;        /* overlay */
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 20px;
+    --space-6: 32px;
+    --fs-height-control: 36px;
+    --fs-height-row: 44px;
+    --fs-height-head: 48px;
+    /* Glas (Rust GlassMaterial; Werte in px bzw. Faktor) */
+    --fs-glass-blur-chrome: 24px;
+    --fs-glass-blur-overlay: 32px;
+    --fs-glass-saturation: 1.4;
+    --fs-glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.18);   /* EIN Schatten (ADR 0074:56) */
+    --fs-glass-edge: 1px;
+    --fs-glass-backdrop: blur(24px) saturate(1.4);   /* Wert für `backdrop-filter` (chrome); Overlay: blur(32px) */
+}
+/* Gantt/Zeitleiste: abgeleitet aus der Palette, nicht aus einem Vorbild */
+:root {
+    --fs-timeline-today: var(--accent);
+    --fs-timeline-bar: var(--accent);
+    --fs-timeline-bar-progress: color-mix(in srgb, var(--accent) 60%, var(--surface));
+    --fs-timeline-arrow: var(--text-secondary);
+    --fs-timeline-grid: var(--border);
+    --fs-timeline-weekend: color-mix(in srgb, var(--text-primary) 4%, var(--surface));
+    --fs-timeline-label: var(--text-primary);
+}

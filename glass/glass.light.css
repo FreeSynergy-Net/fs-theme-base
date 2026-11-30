@@ -1,0 +1,28 @@
+/* Glass (glass) – Theme-Reihe: eigene Reihe „Glass“ (kein Vorbildprodukt)
+ * angelehnt an: nichts Bestimmtes; Stilname laut ADR 0074:51 (Calm, Office, Craft, Glass, Playful, Contrast); Glas = Hintergrund-Unschärfe, Transluzenz, EIN Schatten (ADR 0074:56)
+ * Herkunft der Zahlenwerte: KEINE – eigener Entwurf, alle Werte von C5 gesetzt; Lizenz: unsere (MIT OR Apache-2.0)
+ * Status: ungeprueft – Kontrast NICHT gemessen (Glas hängt vom Hintergrund ab; WCAG-Prüfung auf Volltonersatz nötig); Entwurf, kein Vorbild-Abgleich.
+ * Art: OVERLAY auf ein Basis-Theme: Palette/Maße/Radien/Glas; Block-Einträge je Component fehlen (ABDECKUNG.md).
+ * Glas in Blinc: auch CSS kann es (`backdrop-filter: blur(..) saturate(..)` → GlassMaterial, blinc_css parser/properties/apply.rs:521-549 upstream gelesen); Rust-API GlassMaterial daneben. Die --fs-glass-*-Tokens sind Werte für `backdrop-filter`/den Leser (Opus-Entscheid ENTSCHEID-rust-style-oder-css.md Frage 3). Ob var() in backdrop-filter aufgelöst wird: nicht belegt.
+ * Blinc-Tokens wo vorhanden, eigene Tokens --fs-* (Namen VORGESCHLAGEN).
+ */
+
+/* Glass – light: Volltonersatz (wo Glas nicht geht) und Tönungen */
+:root {
+    --background: #EEF1F6;
+    --surface: rgba(255, 255, 255, 0.62);          /* Glasfläche */
+    --surface-elevated: rgba(255, 255, 255, 0.78); /* Overlay-Glas */
+    --input-bg: rgba(255, 255, 255, 0.85);
+    --text-primary: #14181F;
+    --text-secondary: #4A5262;
+    --border: rgba(20, 24, 31, 0.18);
+    --border-focus: #2F6FE4;
+    --accent: #2F6FE4;
+    --primary: #2F6FE4;
+    --text-inverse: #FFFFFF;
+    --accent-subtle: rgba(47, 111, 228, 0.12);
+    --selection: rgba(47, 111, 228, 0.22);
+    --error: #C4302B;
+    --success: #1E7F4B;
+    --fs-glass-tint: rgba(255, 255, 255, 0.55);
+}

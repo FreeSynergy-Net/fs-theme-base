@@ -1,0 +1,8 @@
+id = "flat"
+series = "KDE-Reihe (Breeze/Kirigami)"
+based-on = "KDE Breeze / Discover"
+source = "https://github.com/KDE/breeze"
+source-license = "LGPL-2.0-or-later (Breeze); Discover gemischt LGPL/GPL; nur Zahlenwerte"
+kind = "Overlay"
+base = "nicht festgelegt (Overlay auf ein Basis-Theme)"
+status = "ungeprüft"

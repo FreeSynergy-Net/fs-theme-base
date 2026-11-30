@@ -1,0 +1,40 @@
+/* Pane – Theme-Reihe: Windows-Fluent-2-Reihe
+ * angelehnt an: Windows 11 / Fluent 2   (Register: /srv/FreeSynergy/.scratch/woche-11-23/themes/REIHEN.md; Name VORSCHLAG, Klärung mit 8a)
+ * Herkunft der Zahlenwerte: https://github.com/microsoft/fluentui (packages/react-components/react-theme/src/alias/lightColor.ts, darkColor.ts, global/*)   Lizenz/Status der Quelle: MIT (microsoft/fluentui, LICENSE-Text belegt; GitHub-API meldet NOASSERTION)
+ * Beleg: woche-11-23/themes/quellen/FLUENT-2.md
+ * Status: ungeprueft – Haiku-Auszug, Rollenzuordnung eigene Setzung; nur Einzelwerte (Fakten), keine Dateien, Schriften, Logos, Icons, Marken.
+ * Hinweis: Segoe UI, Segoe Fluent Icons und Windows-/Microsoft-Marken sind nicht übernommen; nur Einzelwerte (MIT-Quelle). Zum Vergleich gedacht, eigene ID, eigenes Gesamtbild; vor Release vom Nutzer angesehen.
+ * Art: OVERLAY auf ein Basis-Theme (Palette/Maße/Radien); Block-Einträge je Component fehlen (ABDECKUNG.md). Laden: <id>.css + <id>.light.css ODER <id>.dark.css.
+ * Namen: Blinc-Tokens (--background, --surface, …) wo vorhanden; eigene --fs-* (VORGESCHLAGEN).
+ */
+
+/* Pane: Maße, Radien, Schrift (beide Schemata) */
+:root {
+    /* Schrift: Familienname nur als Hinweis in theme.toml `font-hint` */
+    --radius-default: 4px;   /* control: borderRadiusMedium */
+    --radius-lg: 8px;   /* card: borderRadiusXLarge */
+    --radius-xl: 8px;   /* overlay: borderRadiusXLarge */
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-6: 24px;   /* Fluent-Name xxl; Fluent xl = 20 px */
+    --fs-focus-width: 2px;   /* Button-Outline; Versatz nicht belegt */
+    --text-xs: 12px;   /* caption1 12/16 */
+    --text-base: 14px;   /* body1 14/20 */
+    --text-xl: 20px;   /* subtitle1 20/28 Semibold */
+    --text-2xl: 28px;   /* title2 28/36 Semibold */
+    /* Höhen (control/row/head), Dichte, Transluzenz: nicht belegt (Fluent hat keine Höhen-Tokens) */
+    /* Schrift: Fluent nennt Segoe UI (nicht frei, nicht übernommen); Ersatz wie unser windows-Stil: */
+}
+
+/* Gantt/Zeitleiste (Component `timeline`): ABGELEITET aus der Palette dieses Themes, NICHT aus dem Vorbild belegt (eigene Setzung, ungeprüft) */
+:root {
+    --fs-timeline-today: var(--accent);
+    --fs-timeline-bar: var(--accent);
+    --fs-timeline-bar-progress: color-mix(in srgb, var(--accent) 60%, var(--surface));
+    --fs-timeline-arrow: var(--text-secondary);
+    --fs-timeline-grid: var(--border);
+    --fs-timeline-weekend: color-mix(in srgb, var(--text-primary) 4%, var(--surface));
+    --fs-timeline-label: var(--text-primary);
+}

@@ -1,0 +1,33 @@
+/* Pane – Theme-Reihe: Windows-Fluent-2-Reihe
+ * angelehnt an: Windows 11 / Fluent 2   (Register: /srv/FreeSynergy/.scratch/woche-11-23/themes/REIHEN.md; Name VORSCHLAG, Klärung mit 8a)
+ * Herkunft der Zahlenwerte: https://github.com/microsoft/fluentui (packages/react-components/react-theme/src/alias/lightColor.ts, darkColor.ts, global/*)   Lizenz/Status der Quelle: MIT (microsoft/fluentui, LICENSE-Text belegt; GitHub-API meldet NOASSERTION)
+ * Beleg: woche-11-23/themes/quellen/FLUENT-2.md
+ * Status: ungeprueft – Haiku-Auszug, Rollenzuordnung eigene Setzung; nur Einzelwerte (Fakten), keine Dateien, Schriften, Logos, Icons, Marken.
+ * Hinweis: Segoe UI, Segoe Fluent Icons und Windows-/Microsoft-Marken sind nicht übernommen; nur Einzelwerte (MIT-Quelle). Zum Vergleich gedacht, eigene ID, eigenes Gesamtbild; vor Release vom Nutzer angesehen.
+ * Art: OVERLAY auf ein Basis-Theme (Palette/Maße/Radien); Block-Einträge je Component fehlen (ABDECKUNG.md). Laden: <id>.css + <id>.light.css ODER <id>.dark.css.
+ * Namen: Blinc-Tokens (--background, --surface, …) wo vorhanden; eigene --fs-* (VORGESCHLAGEN).
+ */
+
+/* Pane – light */
+:root {
+    --background: #f5f5f5;   /* ground */
+    --surface: #ffffff;   /* panel */
+    --text-primary: #242424;   /* text */
+    --text-secondary: #616161;   /* text_weak */
+    --border: #d1d1d1;   /* border */
+    --accent: #0f6cbd;   /* accent */
+    --text-link: #0f6cbd;   /* accent_text */
+    --text-inverse: #ffffff;   /* on_accent */
+    --border-focus: #000000;   /* focus */
+    --accent-subtle: #f5f5f5;   /* hover */
+    --selection: #ebebeb;   /* selected */
+    --error: #b10e1c;   /* error */
+    --success: #0e700e;   /* success */
+    --primary: #0f6cbd;
+    --warning: #bc4b09;
+    --fs-focus-inner: #ffffff;   /* Fluent: zweifarbig, außen #000000 */
+    --fs-border-accessible: #616161;
+    --shadow-sm: 0 0 2px rgba(0,0,0,.12), 0 2px 4px rgba(0,0,0,.14);   /* shadow4 */
+    --shadow-lg: 0 0 2px rgba(0,0,0,.12), 0 8px 16px rgba(0,0,0,.14);   /* shadow16 */
+    /* field, info: nicht belegt */
+}

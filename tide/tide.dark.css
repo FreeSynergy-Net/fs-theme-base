@@ -1,0 +1,30 @@
+/* Tide – Theme-Reihe: Vikunja-Reihe
+ * angelehnt an: Vikunja (Aufgabenverwaltung)   (Register: /srv/FreeSynergy/.scratch/woche-11-23/themes/REIHEN.md; Name VORSCHLAG, Klärung mit 8a)
+ * Herkunft der Zahlenwerte: https://github.com/go-vikunja/vikunja (frontend/src/styles: custom-properties/colors.scss, shadows.scss, common-imports.scss, theme/content.scss)   Lizenz der Quelle: AGPL-3.0 (per GitHub-API belegt)
+ * Beleg: woche-11-23/themes/quellen/OFFENE-PRODUKTE.md §1 (hell 15 von 16, dunkel 16 von 16 Farbfeldern)
+ * Status: ungeprueft – Haiku-Auszug, Rollenzuordnung eigene Setzung; nur Einzelwerte, keine Dateien, Schriften, Logos, Marken.
+ * Hinweis: Schrift Quicksand/Open Sans, Vikunja-Marken und -Logos sind nicht übernommen; nur Einzelwerte (Fakten) aus der AGPL-Quelle. Zum Vergleich gedacht, eigene ID, eigenes Gesamtbild; vor Release vom Nutzer angesehen.
+ * Art: TEIL-THEME (Overlay auf ein Basis-Theme): Palette, Control-/Zeilenhöhe, Radius, Fokusring; Block-Einträge je Component fehlen. Nutzerentscheid 25.11.: Vikunja bekommt ein Theme (Bewertung des Helfers: ohne unverwechselbares Aussehen außer Blau und Schrift – Grauskala entspricht der Tailwind-Skala, nicht Vikunja-spezifisch).
+ * Laden: <id>.css + <id>.light.css ODER <id>.dark.css.
+ */
+
+/* Tide – dark */
+:root {
+    --background: #1F2937;
+    --surface: #111827;
+    --input-bg: #111827;   /* vererbt von panel */
+    --text-primary: #F3F4F6;
+    --text-secondary: #4B5563;   /* Quellwert; geringer Kontrast zum Hintergrund – Kontrast nicht gemessen */
+    --border: #374151;
+    --accent: #2B7BFD;
+    --primary: #2B7BFD;
+    --text-inverse: #FFFFFF;
+    --border-focus: rgba(43, 123, 253, 0.5);
+    --accent-subtle: #1F2937;   /* hover (--dropdown-item-hover-background-color = grey-100) */
+    --selection: #0362FC;
+    --error: #FF4136;
+    --success: #00DB60;
+    --warning: #FF851B;
+    --info: #3E8ED0;
+    --shadow-sm: 0 3px 6px rgba(17, 24, 39, 0.80), 0 2px 4px rgba(17, 24, 39, 0.60);
+}

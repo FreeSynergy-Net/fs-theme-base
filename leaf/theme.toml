@@ -1,0 +1,8 @@
+id = "leaf"
+series = "Android-Material-Reihe (F-Droid)"
+based-on = "F-Droid"
+source = "https://gitlab.com/fdroid/fdroidclient"
+source-license = "GPL-3.0"
+kind = "Overlay"
+base = "nicht festgelegt (Overlay auf ein Basis-Theme)"
+status = "prüfen"

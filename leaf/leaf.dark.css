@@ -1,0 +1,25 @@
+/* Leaf (leaf) – Theme-Reihe: Android-Material-Reihe (F-Droid)
+ * angelehnt an: F-Droid   (Register: /srv/FreeSynergy/.scratch/woche-11-23/themes/REIHEN.md)
+ * Herkunft der Zahlenwerte: https://gitlab.com/fdroid/fdroidclient   Lizenz der Quelle: GPL-3.0
+ * Beleg: woche-11-23/installer/DOSSIER-D-fdroid-homebrew.md §1f
+ * Status: ungeprueft; vor Release vom Nutzer angesehen – Haiku-Auszug, Rollenzuordnung eigene Setzung; nur Einzelwerte (Fakten), keine Dateien, Schriften, Logos, Marken.
+ * Art: OVERLAY auf ein Basis-Theme: Palette/Maße/Radien; Block-Einträge je Component fehlen (siehe ABDECKUNG.md)
+ * Laden: <id>.css (gemeinsam) + <id>.light.css ODER <id>.dark.css je Schema (Blinc ThemeBundle/`set_css`, :root-Variablen).
+ * Namen: Blinc-Tokens (--background, --surface, …) wo Blinc eines hat; eigene Tokens `--fs-*` (Namen VORGESCHLAGEN, THEME-CONTRACT-Tokens jenseits des Blinc-Satzes).
+ */
+
+/* Leaf – dark: Farben */
+:root {
+    --background: #111318;   /* ground */
+    --surface: #1D2024;   /* panel */
+    --text-primary: #E1E2E9;   /* text */
+    --text-secondary: #C3C6CF;   /* text_weak */
+    --border: #43474E;   /* border */
+    --accent: #A6C8FF;   /* accent */
+    /* accent_text = on_accent im Dossier (Text AUF dem Akzent) – als --text-link ungeeignet, nicht gesetzt */
+    --text-inverse: #01315E;   /* on_accent */
+    --selection: #A6C8FF;   /* selected */
+    --error: #FFB4AB;   /* error */
+    --primary: #A6C8FF;   /* accent */
+}
+/* nicht belegt (fehlen absichtlich, Basis-Theme gilt): field, focus, hover, success */

@@ -1,0 +1,15 @@
+/* Frost (frost) – Theme-Reihe: Windows-WinUI-Reihe (UniGetUI)
+ * angelehnt an: UniGetUI   (Register: /srv/FreeSynergy/.scratch/woche-11-23/themes/REIHEN.md)
+ * Herkunft der Zahlenwerte: https://github.com/Devolutions/UniGetUI   Lizenz der Quelle: MIT
+ * Beleg: woche-11-23/installer/DOSSIER-C-windows.md
+ * Status: ungeprueft – Haiku-Auszug, Rollenzuordnung eigene Setzung; nur Einzelwerte (Fakten), keine Dateien, Schriften, Logos, Marken.
+ * Art: OVERLAY auf ein Basis-Theme: Palette/Maße/Radien; Block-Einträge je Component fehlen (siehe ABDECKUNG.md)
+ * Laden: <id>.css (gemeinsam) + <id>.light.css ODER <id>.dark.css je Schema (Blinc ThemeBundle/`set_css`, :root-Variablen).
+ * Namen: Blinc-Tokens (--background, --surface, …) wo Blinc eines hat; eigene Tokens `--fs-*` (Namen VORGESCHLAGEN, THEME-CONTRACT-Tokens jenseits des Blinc-Satzes).
+ */
+
+/* Frost – dark: Farben */
+:root {
+    --text-primary: #FFFFFF;   /* text */
+}
+/* nicht belegt (fehlen absichtlich, Basis-Theme gilt): ground, panel, field, text_weak, border, accent, accent_text, on_accent, focus, hover, selected, error, success */
