@@ -1,10 +1,9 @@
 /* Ridge – Theme-Reihe: SAP-Fiori-Horizon-Reihe
- * angelehnt an: SAP Fiori (Theme Horizon)   (Register: /srv/FreeSynergy/.scratch/woche-11-23/themes/REIHEN.md; Name VORSCHLAG, Klärung mit 8a)
+ * angelehnt an: SAP Fiori (Theme Horizon)
  * Herkunft der Zahlenwerte: https://github.com/SAP/openui5 (src/themelib_sap_horizon, base.less) und https://github.com/SAP/theming-base-content (content/Base/baseLib/sap_horizon/variables.json)   Lizenz/Status der Quelle: Apache-2.0 (OpenUI5 und theming-base-content, per GitHub-API belegt)
- * Beleg: woche-11-23/themes/quellen/SAP-HORIZON.md
  * Status: ungeprueft – Haiku-Auszug, Rollenzuordnung eigene Setzung; nur Einzelwerte (Fakten), keine Dateien, Schriften, Logos, Icons, Marken.
- * Hinweis: Schrift „72“, SAP-Marken und Icons sind nicht übernommen; nur Einzelwerte (Apache-2.0-Quelle). Zum Vergleich gedacht, eigene ID, eigenes Gesamtbild; vor Release vom Nutzer angesehen.
- * Art: OVERLAY auf ein Basis-Theme (Palette/Maße/Radien); Block-Einträge je Component fehlen (ABDECKUNG.md). Laden: <id>.css + <id>.light.css ODER <id>.dark.css.
+ * Hinweis: Schrift „72“, SAP-Marken und Icons sind nicht übernommen; nur Einzelwerte (Apache-2.0-Quelle). Zum Vergleich gedacht, eigene ID, eigenes Gesamtbild; vor einem Release noch von einem Menschen anzusehen (offen).
+ * Art: OVERLAY auf ein Basis-Theme (Palette/Maße/Radien); Block-Einträge je Component fehlen. Laden: <id>.css + <id>.light.css ODER <id>.dark.css.
  * Namen: Blinc-Tokens (--background, --surface, …) wo vorhanden; eigene --fs-* (VORGESCHLAGEN).
  */
 

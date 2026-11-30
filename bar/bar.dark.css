@@ -1,11 +1,10 @@
 /* Bar (bar) – Theme-Reihe: Gantt-Reihe (Frappe Gantt)
- * angelehnt an: Frappe Gantt   (Register: /srv/FreeSynergy/.scratch/woche-11-23/themes/REIHEN.md)
+ * angelehnt an: Frappe Gantt
  * Herkunft der Zahlenwerte: https://github.com/frappe/gantt   Lizenz der Quelle: MIT
- * Beleg: woche-11-23/kalender/vorbilder/DOSSIER-D-gantt.md §4
  * Status: ungeprueft – Haiku-Auszug, Rollenzuordnung eigene Setzung; nur Einzelwerte (Fakten), keine Dateien, Schriften, Logos, Marken.
- * Art: TEIL-THEME (Overlay), kein vollständiges Theme (THEME-CONTRACT.md:70): keine Block-Einträge
+ * Art: TEIL-THEME (Overlay), kein vollständiges Theme: keine Block-Einträge
  * Laden: <id>.css (gemeinsam) + <id>.light.css ODER <id>.dark.css je Schema (Blinc ThemeBundle/`set_css`, :root-Variablen).
- * Namen: Blinc-Tokens (--background, --surface, …) wo Blinc eines hat; eigene Tokens `--fs-*` (Namen VORGESCHLAGEN, THEME-CONTRACT-Tokens jenseits des Blinc-Satzes).
+ * Namen: Blinc-Tokens (--background, --surface, …) wo Blinc eines hat; eigene Tokens `--fs-*` (Namen VORGESCHLAGEN, Theme-Tokens jenseits des Blinc-Satzes).
  */
 /* Bar – dark: Gantt-Farben (Vorbild-Werte) */
 :root {

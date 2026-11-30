@@ -4,6 +4,6 @@ based-on = "Windows 11 / Fluent 2"
 source = "https://github.com/microsoft/fluentui"
 source-license = "MIT"
 kind = "Overlay"
-base = "nicht festgelegt (Overlay auf ein Basis-Theme)"
+base = "admin"   # eigene Setzung von uns (Voreinstellung), keine Angabe der Quelle
 font-hint = "Selawik, Inter, Noto Sans"
 status = "ungeprüft"

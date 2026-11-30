@@ -1,11 +1,10 @@
 /* Soft (soft) – Theme-Reihe: GNOME-Reihe (libadwaita)
- * angelehnt an: GNOME Software / libadwaita   (Register: /srv/FreeSynergy/.scratch/woche-11-23/themes/REIHEN.md)
+ * angelehnt an: GNOME Software / libadwaita
  * Herkunft der Zahlenwerte: https://github.com/GNOME/libadwaita   Lizenz der Quelle: LGPL-2.1 (libadwaita), GNOME Software GPL-2.0
- * Beleg: woche-11-23/installer/DOSSIER-A-gnome-flatpak.md §3
  * Status: ungeprueft – Haiku-Auszug, Rollenzuordnung eigene Setzung; nur Einzelwerte (Fakten), keine Dateien, Schriften, Logos, Marken.
- * Art: OVERLAY auf ein Basis-Theme: Palette/Maße/Radien; Block-Einträge je Component fehlen (siehe ABDECKUNG.md)
+ * Art: OVERLAY auf ein Basis-Theme: Palette/Maße/Radien; Block-Einträge je Component fehlen
  * Laden: <id>.css (gemeinsam) + <id>.light.css ODER <id>.dark.css je Schema (Blinc ThemeBundle/`set_css`, :root-Variablen).
- * Namen: Blinc-Tokens (--background, --surface, …) wo Blinc eines hat; eigene Tokens `--fs-*` (Namen VORGESCHLAGEN, THEME-CONTRACT-Tokens jenseits des Blinc-Satzes).
+ * Namen: Blinc-Tokens (--background, --surface, …) wo Blinc eines hat; eigene Tokens `--fs-*` (Namen VORGESCHLAGEN, Theme-Tokens jenseits des Blinc-Satzes).
  */
 
 /* Soft – light: Farben */

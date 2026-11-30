@@ -1,11 +1,10 @@
 /* Flat (flat) – Theme-Reihe: KDE-Reihe (Breeze/Kirigami)
- * angelehnt an: KDE Breeze / Discover   (Register: /srv/FreeSynergy/.scratch/woche-11-23/themes/REIHEN.md)
+ * angelehnt an: KDE Breeze / Discover
  * Herkunft der Zahlenwerte: https://github.com/KDE/breeze   Lizenz der Quelle: LGPL-2.0-or-later (Breeze); Discover gemischt LGPL/GPL
- * Beleg: woche-11-23/installer/DOSSIER-B-kde-synaptic.md §2e
  * Status: ungeprueft – Haiku-Auszug, Rollenzuordnung eigene Setzung; nur Einzelwerte (Fakten), keine Dateien, Schriften, Logos, Marken.
- * Art: OVERLAY auf ein Basis-Theme: Palette/Maße/Radien; Block-Einträge je Component fehlen (siehe ABDECKUNG.md)
+ * Art: OVERLAY auf ein Basis-Theme: Palette/Maße/Radien; Block-Einträge je Component fehlen
  * Laden: <id>.css (gemeinsam) + <id>.light.css ODER <id>.dark.css je Schema (Blinc ThemeBundle/`set_css`, :root-Variablen).
- * Namen: Blinc-Tokens (--background, --surface, …) wo Blinc eines hat; eigene Tokens `--fs-*` (Namen VORGESCHLAGEN, THEME-CONTRACT-Tokens jenseits des Blinc-Satzes).
+ * Namen: Blinc-Tokens (--background, --surface, …) wo Blinc eines hat; eigene Tokens `--fs-*` (Namen VORGESCHLAGEN, Theme-Tokens jenseits des Blinc-Satzes).
  */
 
 /* Flat – dark: Farben */

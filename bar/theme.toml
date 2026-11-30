@@ -4,5 +4,5 @@ based-on = "Frappe Gantt"
 source = "https://github.com/frappe/gantt"
 source-license = "MIT"
 kind = "Overlay (Teil-Theme)"
-base = "nicht festgelegt (Overlay auf ein Basis-Theme)"
+base = "admin"   # eigene Setzung von uns (Voreinstellung), keine Angabe der Quelle
 status = "ungeprüft"

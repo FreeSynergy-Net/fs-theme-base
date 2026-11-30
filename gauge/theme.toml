@@ -4,5 +4,5 @@ based-on = "Nextcloud (nur der Maßsatz)"
 source = "https://github.com/nextcloud/server"
 source-license = "AGPL-3.0 (nur Maße); Farben eigen"
 kind = "Overlay (Teil-Theme)"
-base = "nicht festgelegt (Overlay auf ein Basis-Theme)"
-status = "prüfen"
+base = "admin"   # eigene Setzung von uns (Voreinstellung), keine Angabe der Quelle
+status = "ungeprüft"

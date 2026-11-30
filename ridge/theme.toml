@@ -4,6 +4,6 @@ based-on = "SAP Fiori (Horizon)"
 source = "https://github.com/SAP/openui5 und https://github.com/SAP/theming-base-content"
 source-license = "Apache-2.0"
 kind = "Overlay"
-base = "nicht festgelegt (Overlay auf ein Basis-Theme)"
+base = "admin"   # eigene Setzung von uns (Voreinstellung), keine Angabe der Quelle
 font-hint = "Inter, Noto Sans"
 status = "ungeprüft"

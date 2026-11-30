@@ -1,10 +1,9 @@
 /* Pane – Theme-Reihe: Windows-Fluent-2-Reihe
- * angelehnt an: Windows 11 / Fluent 2   (Register: /srv/FreeSynergy/.scratch/woche-11-23/themes/REIHEN.md; Name VORSCHLAG, Klärung mit 8a)
+ * angelehnt an: Windows 11 / Fluent 2
  * Herkunft der Zahlenwerte: https://github.com/microsoft/fluentui (packages/react-components/react-theme/src/alias/lightColor.ts, darkColor.ts, global/*)   Lizenz/Status der Quelle: MIT (microsoft/fluentui, LICENSE-Text belegt; GitHub-API meldet NOASSERTION)
- * Beleg: woche-11-23/themes/quellen/FLUENT-2.md
  * Status: ungeprueft – Haiku-Auszug, Rollenzuordnung eigene Setzung; nur Einzelwerte (Fakten), keine Dateien, Schriften, Logos, Icons, Marken.
- * Hinweis: Segoe UI, Segoe Fluent Icons und Windows-/Microsoft-Marken sind nicht übernommen; nur Einzelwerte (MIT-Quelle). Zum Vergleich gedacht, eigene ID, eigenes Gesamtbild; vor Release vom Nutzer angesehen.
- * Art: OVERLAY auf ein Basis-Theme (Palette/Maße/Radien); Block-Einträge je Component fehlen (ABDECKUNG.md). Laden: <id>.css + <id>.light.css ODER <id>.dark.css.
+ * Hinweis: Segoe UI, Segoe Fluent Icons und Windows-/Microsoft-Marken sind nicht übernommen; nur Einzelwerte (MIT-Quelle). Zum Vergleich gedacht, eigene ID, eigenes Gesamtbild; vor einem Release noch von einem Menschen anzusehen (offen).
+ * Art: OVERLAY auf ein Basis-Theme (Palette/Maße/Radien); Block-Einträge je Component fehlen. Laden: <id>.css + <id>.light.css ODER <id>.dark.css.
  * Namen: Blinc-Tokens (--background, --surface, …) wo vorhanden; eigene --fs-* (VORGESCHLAGEN).
  */
 

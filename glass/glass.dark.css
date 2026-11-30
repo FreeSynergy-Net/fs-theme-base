@@ -1,9 +1,9 @@
 /* Glass (glass) – Theme-Reihe: eigene Reihe „Glass“ (kein Vorbildprodukt)
- * angelehnt an: nichts Bestimmtes; Stilname laut ADR 0074:51 (Calm, Office, Craft, Glass, Playful, Contrast); Glas = Hintergrund-Unschärfe, Transluzenz, EIN Schatten (ADR 0074:56)
- * Herkunft der Zahlenwerte: KEINE – eigener Entwurf, alle Werte von C5 gesetzt; Lizenz: unsere (MIT OR Apache-2.0)
+ * angelehnt an: nichts Bestimmtes; Stilname (Calm, Office, Craft, Glass, Playful, Contrast); Glas = Hintergrund-Unschärfe, Transluzenz, EIN Schatten
+ * Herkunft der Zahlenwerte: KEINE – eigener Entwurf, alle Werte von uns gesetzt; Lizenz: unsere (MIT)
  * Status: ungeprueft – Kontrast NICHT gemessen (Glas hängt vom Hintergrund ab; WCAG-Prüfung auf Volltonersatz nötig); Entwurf, kein Vorbild-Abgleich.
- * Art: OVERLAY auf ein Basis-Theme: Palette/Maße/Radien/Glas; Block-Einträge je Component fehlen (ABDECKUNG.md).
- * Glas in Blinc: auch CSS kann es (`backdrop-filter: blur(..) saturate(..)` → GlassMaterial, blinc_css parser/properties/apply.rs:521-549 upstream gelesen); Rust-API GlassMaterial daneben. Die --fs-glass-*-Tokens sind Werte für `backdrop-filter`/den Leser (Opus-Entscheid ENTSCHEID-rust-style-oder-css.md Frage 3). Ob var() in backdrop-filter aufgelöst wird: nicht belegt.
+ * Art: OVERLAY auf ein Basis-Theme: Palette/Maße/Radien/Glas; Block-Einträge je Component fehlen.
+ * Glas in Blinc: auch CSS kann es (`backdrop-filter: blur(..) saturate(..)` → GlassMaterial, blinc_css parser/properties/apply.rs:521-549 upstream gelesen); Rust-API GlassMaterial daneben. Die --fs-glass-*-Tokens sind Werte für `backdrop-filter`/den Leser. Ob var() in backdrop-filter aufgelöst wird: nicht belegt.
  * Blinc-Tokens wo vorhanden, eigene Tokens --fs-* (Namen VORGESCHLAGEN).
  */
 
