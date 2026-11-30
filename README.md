@@ -10,7 +10,7 @@ A theme is only CSS: it carries no font, no icons, no logos, no images. A font f
 - AI (Claude, Sonnet) took part in preparing these files; the values were extracted from public sources by AI helpers and are **not yet reviewed by a human**. A human look is still open before any release.
 - The numbers are facts (single colour/size values) read from the named sources. No files, fonts, logos or icons of the originals are included.
 - The theme IDs are our own, brand-free names. "Based on" is only a statement of origin, meant for comparing our look with the model.
-- Themes from GPL, AGPL or proprietary sources are not included for now (they need a human check first).
+- Themes whose values come only or mainly from GPL, AGPL or proprietary sources (leaf, tide, crisp) are not included for now; they need a human check first. Some included themes still touch such sources in part: `soft` (GPL sources: GNOME Software, Calendar), `flat` (Discover, mixed LGPL/GPL) and `gauge` (sizes from an AGPL source, colours our own); see the tables below.
 - Every theme is an overlay on a base style (`base` in `theme.toml` is our own default setting, `admin`, not a statement of the source); per-component blocks are missing.
 - The current reader of these files silently ignores tokens it does not know (for example `--fs-glass-*`, `--fs-focus-inner`, `--radius-sm`). Those values do not take effect yet; the glass effect of `glass` therefore does not work until the reader is extended.
 - The licence assessment is not legal advice.
