@@ -1,0 +1,14 @@
+# One line per package (`fs-blueprint package set`): KIND|FOLDER|SPDX|LICENCE-FILE[,...]|REQUIRES[,...]
+# Licence = the repo licence; the origin and the review status of each theme are in its theme.toml and in README.md.
+theme|bar|MIT|LICENSE|
+theme|candy|MIT|LICENSE|
+theme|contrast|MIT|LICENSE|
+theme|flat|MIT|LICENSE|
+theme|frost|MIT|LICENSE|
+theme|gauge|MIT|LICENSE|
+theme|glass|MIT|LICENSE|
+theme|night|MIT|LICENSE|
+theme|pane|MIT|LICENSE|
+theme|paper|MIT|LICENSE|
+theme|ridge|MIT|LICENSE|
+theme|soft|MIT|LICENSE|
