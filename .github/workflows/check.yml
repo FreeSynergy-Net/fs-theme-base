@@ -12,11 +12,11 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: every theme is listed in packaging/sets.list, every listed one is there, no links
+      - name: every theme is listed or held back in packaging/sets.list, every listed one is there, no links
         run: |
           set -euo pipefail
           for t in */theme.toml; do d=${t%/theme.toml}
-            grep -q "^theme|$d|" packaging/sets.list || { echo "::error::$d is not in packaging/sets.list"; exit 1; }
+            grep -qE "^(theme\|$d\||# held back: $d )" packaging/sets.list || { echo "::error::$d is neither listed nor held back in packaging/sets.list"; exit 1; }
           done
           grep '^theme|' packaging/sets.list | while IFS='|' read -r _ d _; do
             for f in "$d.css" "$d.light.css" "$d.dark.css" theme.toml; do [ -f "$d/$f" ] || { echo "::error::$d/$f is missing"; exit 1; }; done

@@ -1,14 +1,15 @@
 # One line per package (`fs-blueprint package set`): KIND|FOLDER|SPDX|LICENCE-FILE[,...]|REQUIRES[,...]
 # Licence = the repo licence; the origin and the review status of each theme are in its theme.toml and in README.md.
+# Held back until a human has settled the licence (none is guessed here); the sources are named in <id>/theme.toml, the CSS header and README.md "Third-party sources":
+# held back: flat (values partly from KDE Breeze LGPL and Discover, mixed LGPL/GPL)
+# held back: gauge (sizes from Nextcloud, AGPL-3.0)
+# held back: soft (values from libadwaita LGPL-2.1, GNOME Software and Calendar GPL)
+# held back: ridge (source is Apache-2.0, no statement that the theme may be labelled MIT)
 theme|bar|MIT|LICENSE|
 theme|candy|MIT|LICENSE|
 theme|contrast|MIT|LICENSE|
-theme|flat|MIT|LICENSE|
 theme|frost|MIT|LICENSE|
-theme|gauge|MIT|LICENSE|
 theme|glass|MIT|LICENSE|
 theme|night|MIT|LICENSE|
 theme|pane|MIT|LICENSE|
 theme|paper|MIT|LICENSE|
-theme|ridge|MIT|LICENSE|
-theme|soft|MIT|LICENSE|
