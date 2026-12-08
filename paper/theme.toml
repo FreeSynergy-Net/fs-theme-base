@@ -1,0 +1,8 @@
+id = "paper"
+series = "own series"
+based-on = "no model: all values set by the FreeSynergy project"
+source = "none (own draft)"
+source-license = "none; ours (MIT)"
+kind = "Theme"   # complete: needs no base
+font-hint = "Serif"
+status = "ungeprüft"

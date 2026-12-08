@@ -1,0 +1,30 @@
+/* Night (night): deep dark blue with a cool cyan accent
+ * Own draft of the FreeSynergy project (MIT), no model. AI-made (Claude), not yet reviewed by a human.
+ * Complete theme: sets every token of the reader; token names as in fs-components-styles theme_tokens.rs. */
+
+/* measures, type, corners, effects: both appearances */
+:root {
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 20px;
+    --space-6: 32px;
+    --fs-height-control: 32px;
+    --fs-height-control-dense: 26px;
+    --fs-height-row: 40px;
+    --fs-height-row-dense: 30px;
+    --fs-height-head: 44px;
+    --text-xs: 11px;
+    --text-base: 14px;
+    --fs-line-body: 20px;
+    --text-xl: 17px;
+    --text-2xl: 24px;
+    --fs-label-weight: 500;
+    --radius-default: 7px;
+    --radius-lg: 10px;
+    --radius-xl: 14px;
+    --fs-focus-width: 2px;
+    --fs-focus-offset: 1px;
+    --shadow-sm: 0 2px 6px 0 #00000066;
+    --shadow-lg: 0 12px 36px 0 #00000099;
+}

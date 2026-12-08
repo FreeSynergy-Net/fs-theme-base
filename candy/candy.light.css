@@ -1,0 +1,21 @@
+/* Candy (candy): playful: round, roomy, berry and mint
+ * Own draft of the FreeSynergy project (MIT), no model. AI-made (Claude), not yet reviewed by a human.
+ * Complete theme: sets every token of the reader; token names as in fs-components-styles theme_tokens.rs. */
+
+/* light */
+:root {
+    --background: #fff0f8;
+    --surface: #ffffff;
+    --input-bg: #fffafd;
+    --text-primary: #35103f;
+    --text-secondary: #79457f;
+    --border: #b565a7;
+    --accent: #b8187a;
+    --text-link: #a3116b;
+    --text-inverse: #ffffff;
+    --border-focus: #6a1fb5;
+    --accent-subtle: #ffe3f3;
+    --selection: #e9dcff;
+    --error: #b00f2f;
+    --success: #0b6e54;
+}

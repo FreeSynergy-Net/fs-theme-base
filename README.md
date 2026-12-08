@@ -11,7 +11,8 @@ A theme is only CSS: it carries no font, no icons, no logos, no images. A font f
 - The numbers are facts (single colour/size values) read from the named sources. No files, fonts, logos or icons of the originals are included.
 - The theme IDs are our own, brand-free names. "Based on" is only a statement of origin, meant for comparing our look with the model.
 - Themes whose values come only or mainly from GPL, AGPL or proprietary sources (leaf, tide, crisp) are not included for now; they need a human check first. Some included themes still touch such sources in part: `soft` (GPL sources: GNOME Software, Calendar), `flat` (Discover, mixed LGPL/GPL) and `gauge` (sizes from an AGPL source, colours our own); see the tables below.
-- Every theme is an overlay on a base style (`base` in `theme.toml` is our own default setting, `admin`, not a statement of the source); per-component blocks are missing.
+- The themes taken from a model are overlays on a base style (`base` in `theme.toml` is our own default setting, `admin`, not a statement of the source). `paper`, `night`, `contrast` and `candy` are complete: they set every token of the reader. Per-component blocks are missing in all themes.
+- The installed window host draws only its built-in style names: no theme of this repository can be chosen in a running program yet.
 - The current reader of these files silently ignores tokens it does not know (for example `--fs-glass-*`, `--fs-focus-inner`, `--radius-sm`). Those values do not take effect yet; the glass effect of `glass` therefore does not work until the reader is extended.
 - The licence assessment is not legal advice.
 
@@ -27,6 +28,10 @@ A theme is only CSS: it carries no font, no icons, no logos, no images. A font f
 | `gauge` | measure set (partial theme) | Nextcloud grid sizes only; colours our own | AGPL-3.0 for the sizes (everyday numbers, no colours) | unchecked |
 | `ridge` | SAP Fiori Horizon series | OpenUI5, theming-base-content | Apache-2.0 | unchecked |
 | `pane` | Windows Fluent 2 series | microsoft/fluentui | MIT | unchecked |
+| `paper` | own series, no model: warm and calm | own draft (all values set by us) | ours (MIT) | unchecked by a human; contrast computed |
+| `night` | own series, no model: deep dark blue | own draft | ours (MIT) | unchecked by a human; contrast computed |
+| `contrast` | own series, no model: high contrast | own draft | ours (MIT) | unchecked by a human; contrast computed (text 7:1 or more, edges 4.5:1 or more) |
+| `candy` | own series, no model: playful | own draft | ours (MIT) | unchecked by a human; contrast computed |
 
 ## Third-party sources
 
@@ -43,3 +48,7 @@ A theme is only CSS: it carries no font, no icons, no logos, no images. A font f
 ## Licence
 
 Our own content: MIT (see `LICENSE`). Single values from third-party sources are facts and keep the status given in the tables until the review is done.
+
+## Contrast of the complete themes
+
+Computed (WCAG 2.1) on the token values with the reader of `fs-components-styles`, light and dark, not on drawn pictures: text, weak text and links at least 4.5:1, borders, focus and accent at least 3:1 against ground, panel and field; `contrast` uses 7:1 and 4.5:1.

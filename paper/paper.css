@@ -1,0 +1,30 @@
+/* Paper (paper): warm, calm, light: paper and ink
+ * Own draft of the FreeSynergy project (MIT), no model. AI-made (Claude), not yet reviewed by a human.
+ * Complete theme: sets every token of the reader; token names as in fs-components-styles theme_tokens.rs. */
+
+/* measures, type, corners, effects: both appearances */
+:root {
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 14px;
+    --space-4: 24px;
+    --space-6: 36px;
+    --fs-height-control: 34px;
+    --fs-height-control-dense: 28px;
+    --fs-height-row: 42px;
+    --fs-height-row-dense: 32px;
+    --fs-height-head: 46px;
+    --text-xs: 12px;
+    --text-base: 15px;
+    --fs-line-body: 22px;
+    --text-xl: 18px;
+    --text-2xl: 26px;
+    --fs-label-weight: 500;
+    --radius-default: 6px;
+    --radius-lg: 10px;
+    --radius-xl: 14px;
+    --fs-focus-width: 2px;
+    --fs-focus-offset: 2px;
+    --shadow-sm: 0 1px 3px 0 #4a36202e;
+    --shadow-lg: 0 10px 28px 0 #4a362040;
+}
